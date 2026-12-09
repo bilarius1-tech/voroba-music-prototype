@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#111">
+<title>Анкета по сайту VOROBA MUSIC</title>
+<link rel="icon" href="../img/favicon.png">
+<style>
+:root{--r:#e4161f;--rd:#b80d15;--ln:#e3ded6;--mu:#6c655c;--bg:#f4f1ec}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:#151311;padding-bottom:110px}
+.top{background:#111;color:#fff;padding:12px}.top .w{display:flex;align-items:center;gap:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:15px}.top img{height:34px;width:auto}
+.w{max-width:760px;margin:0 auto;padding:0 14px}
+h1{font-size:26px;line-height:1.15;margin:22px 0 8px}
+.note{background:#fff;border-left:4px solid var(--r);border-radius:10px;padding:12px 14px;margin:14px 0;font-size:14.5px}
+.p{font-size:14.5px;color:var(--mu);margin:6px 0}
+.lk{color:var(--rd);font-weight:600}
+.sec-t{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--r);margin:28px 4px 6px}
+.q{background:#fff;border-radius:14px;padding:14px;margin:10px 0;border:1px solid var(--ln)}
+.q h3{font-size:16px;margin-bottom:4px}.q .d{font-size:13.5px;color:var(--mu);margin-bottom:8px}
+.known{display:inline-block;font-size:11.5px;font-weight:700;background:#fde3e4;color:var(--rd);border-radius:6px;padding:2px 7px;margin-left:6px;vertical-align:2px}
+.inp{width:100%;min-height:46px;padding:10px 12px;border:1px solid #cfc8bd;border-radius:9px;font:inherit;background:#fff}textarea.inp{min-height:90px;resize:vertical}
+.inp:focus{outline:2px solid #e4161f44;border-color:var(--r)}
+label.o{display:flex;gap:10px;align-items:flex-start;min-height:42px;padding:9px 0;border-bottom:1px solid var(--ln);cursor:pointer}label.o:last-of-type{border-bottom:0}
+label.o input{width:20px;height:20px;margin-top:2px;accent-color:var(--r);flex:none}
+.other{margin-top:6px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--ln);padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}
+.bar .in{max-width:760px;margin:0 auto;display:flex;gap:8px}
+.btn{flex:1;min-height:50px;border-radius:10px;border:0;background:var(--r);color:#fff;font-weight:700;font-size:15px;cursor:pointer}.btn.o{background:#fff;color:var(--r);border:2px solid var(--r)}
+.saved{font-size:12px;color:var(--mu);text-align:center;margin-top:16px}
+</style>
+</head>
+<body>
+<div class="top"><div class="w"><img src="../img/voroba-logo-430.png" alt=""><span>Анкета по сайту VOROBA MUSIC</span></div></div>
+<main class="w">
+<h1>Анкета по сайту лейбла</h1>
+<div class="note"><b>Ответы никуда не отправляются.</b> Черновик хранится только в этом браузере на вашем устройстве. В конце нажмите «Скачать ответы (.txt)» или «Скопировать» и пришлите нам в мессенджер. Фото, логотипы и треки тоже присылайте в мессенджер.</div>
+<p class="p">Посмотреть прототипы: <a class="lk" href="../v1/">вариант 1 «Плакат и журнал»</a> · <a class="lk" href="../v2/">вариант 2 «Сцена»</a>. То, что мы уже знаем из ваших материалов, отмечено «известно» и вписано заранее, поправьте, если что-то не так. Отвечать можно не на всё.</p>
+<form id="f" autocomplete="on"></form>
+<p class="saved" id="saved">Черновик сохраняется автоматически в этом браузере.</p>
+</main>
+<div class="bar"><div class="in"><button class="btn o" id="cp" type="button">Скопировать</button><button class="btn" id="dl" type="button">Скачать ответы (.txt)</button></div></div>
+<script>
+(function(){
+/* t: text | area | radio | check ; v: предзаполнено (известно) ; o: варианты ; x: добавить «Другое» */
+var Q=[
+['Контакты'],
+{t:'text',h:'Контактное лицо: имя и фамилия',d:'Кто принимает решения по сайту'},
+{t:'text',h:'Роль в лейбле',d:'Например: основатель, продюсер, менеджер артиста'},
+{t:'text',h:'Телефон'},
+{t:'text',h:'Почта для связи',v:'voroba-music1@yandex.ru',k:1},
+{t:'check',h:'Удобные мессенджеры',o:['Telegram','WhatsApp','MAX','VK'],x:1},
+{t:'text',h:'Юрлицо или ИП лейбла (для политики конфиденциальности и подвала сайта)',d:'Название и ИНН можно прислать позже лично, на сайте публикуются только по вашему решению'},
+
+['Лейбл'],
+{t:'text',h:'Название лейбла и как его писать на сайте',v:'VOROBA MUSIC',k:1,d:'Например: VOROBA MUSIC / Voroba Music / по-русски'},
+{t:'area',h:'Коротко о лейбле: кто вы и зачем лейбл',d:'2–4 предложения. В прототипах стоит текст-пример, его заменим вашим'},
+{t:'text',h:'Год основания и город лейбла'},
+{t:'check',h:'Что лейбл делает для артистов',o:['Запись и сведение','Продюсирование','Съёмка клипов','Продвижение и PR','Дистрибуция на площадки','Организация концертов','Менеджмент'],x:1},
+{t:'text',h:'Слоган, если есть'},
+{t:'radio',h:'Есть ли домен для сайта',o:['Есть','Нужно подобрать'],x:1},
+
+['Артист AGGAFON'],
+{t:'text',h:'Сценическое имя',v:'AGGAFON',k:1},
+{t:'area',h:'Биография',k:1,v:'Агафонов Артём Людвигович. Родился 10 февраля 1989 г. в Москве. Мультиинструменталист, автор-исполнитель песен. Лауреат и дипломант вокальных конкурсов. Гран-при шоу «Большая сцена» в номинации «Авторская песня». Окончил консерваторию имени С. В. Рахманинова в 2015 году. С 2015 по 2022 г. ведущий солист Краснодарского музыкального театра.',d:'Проверьте и дополните'},
+{t:'text',h:'Полное название консерватории',d:'Как писать на сайте: город и полное официальное название'},
+{t:'text',h:'Полное название театра',d:'В брифе: «Краснодарский музыкальный театр имени Леонардо Гатова». Уточните точное написание имени'},
+{t:'text',h:'На каких инструментах играет',d:'Слово «мультиинструменталист» хорошо подкрепить списком'},
+{t:'area',h:'Конкурсы и награды списком (название, год, место)',d:'Например, год Гран-при «Большой сцены»'},
+{t:'radio',h:'Показывать на сайте настоящее имя и дату рождения',o:['Да, всё','Только имя','Только сценическое имя']},
+{t:'radio',h:'Фото',o:['Берём из присланной папки','Будет новая фотосессия'],x:1},
+
+['Музыка и видео'],
+{t:'area',h:'Релизы списком: название, тип (сингл/альбом), дата выхода',v:'«Не за себя» — сингл (дата выхода: ?)\n«Останемся тут» — клип, премьера 2026',k:1},
+{t:'radio',h:'Трек на сайте',o:['Можно выложить целиком','Только фрагмент (как в прототипе, 75 сек.)','Без плеера, только ссылки на площадки']},
+{t:'area',h:'Ссылки на площадки',v:'YouTube: https://youtu.be/CilujD04wjQ (канал @aggafon)\nVK Видео: https://vkvideo.ru/video-2000156005_147156005\nЯндекс Музыка: https://music.yandex.ru/video?ids=605424\nRutube: https://rutube.ru/video/9b1cf7bd02cc4caa950f649d53e379a1/\nЯндекс Диск: https://disk.yandex.ru/d/YIDvRSxICgLbkA',k:1,d:'Добавьте VK Музыку, Звук, Apple Music, Spotify и другие, если есть'},
+{t:'radio',h:'Какой клип главный на сайте',o:['«Останемся тут» (как в прототипе)'],x:1,d:'По ссылкам из брифа открывается клип «Останемся тут», а сингл в материалах — «Не за себя»'},
+{t:'radio',h:'Видео на сайте',o:['Встроенный плеер YouTube','Встроенный плеер Rutube','Оба на выбор (как в прототипе)','Только кнопки-ссылки на площадки']},
+
+['Структура сайта'],
+{t:'radio',h:'Формат',o:['Одна длинная страница (как в прототипах)','Главная + отдельные страницы артистов','Пока одна страница, потом расширим']},
+{t:'check',h:'Какие разделы нужны кроме показанных',o:['Новости','Афиша концертов','Галерея','Пресс-кит для СМИ и организаторов','Мерч','Английская версия'],x:1},
+{t:'text',h:'Чего на сайте быть не должно'},
+
+['Артисты лейбла'],
+{t:'radio',h:'Есть ли уже другие подписанные артисты',o:['Пока только AGGAFON','Есть, пришлём материалы','Скоро появятся']},
+{t:'radio',h:'Как показывать будущих артистов до анонса',o:['Карточки «Скоро» (как в прототипе)','Не показывать, пока нет артиста','Одна карточка «Это можешь быть ты»']},
+{t:'area',h:'Что показывать в карточке артиста',d:'Например: фото, жанр, короткое описание, ссылки, последний релиз'},
+
+['Форма «Мы ищем таланты»'],
+{t:'text',h:'Куда приходят заявки',v:'voroba-music1@yandex.ru',k:1,d:'Можно добавить Telegram-бот или CRM'},
+{t:'check',h:'Поля формы',o:['Имя / псевдоним','Город','Возраст','Жанр','О себе','Ссылка на демо или видеовизитку','Загрузка файлов','Контакт','Соцсети кандидата'],x:1},
+{t:'radio',h:'Файлы от кандидатов',o:['Загрузка прямо на сайте (у Тильды ограничение по размеру файла)','Только ссылки на облако (Яндекс Диск и т. п.)','И то и другое']},
+{t:'area',h:'Кого ищете: жанры, возраст, условия',d:'В прототипе список требований — пример'},
+{t:'radio',h:'Отвечаете ли всем кандидатам',o:['Всем','Только отобранным'],x:1},
+{t:'radio',h:'Политика конфиденциальности и согласие на обработку ПДн',o:['Есть, пришлём','Нужно подготовить']},
+
+['Соцсети и контакты'],
+{t:'area',h:'Соцсети артиста',v:'Instagram: https://www.instagram.com/aggafonmusic\nYouTube: @aggafon',k:1},
+{t:'area',h:'Соцсети и контакты лейбла',d:'VK, Telegram, телефон. В прототипах на этом месте заглушка'},
+{t:'radio',h:'Ссылку на Instagram на сайте',o:['Оставить с пометкой о Meta','Убрать']},
+
+['Дизайн'],
+{t:'radio',h:'Какой вариант ближе',o:['Вариант 1 «Плакат и журнал»','Вариант 2 «Сцена»','Смесь: напишите, что откуда взять']},
+{t:'area',h:'Что понравилось и что поменять'},
+{t:'radio',h:'Эффект «магнитной жидкости» на первом экране варианта 2',o:['Оставить','Убрать','Сделать спокойнее']},
+{t:'radio',h:'Логотип',o:['Используем присланный (крылья VOROBA MUSIC)','Нужна версия для светлого фона','Будет новый']},
+
+['Тильда и запуск'],
+{t:'radio',h:'Аккаунт Тильды',o:['Есть, дадим доступ','Нужно завести']},
+{t:'text',h:'Кто будет обновлять сайт после запуска'},
+{t:'text',h:'Желаемый срок запуска'},
+{t:'area',h:'Что ещё важно знать'}
+];
+var f=document.getElementById('f'),KEY='voroba-anketa-v1',n=0,h='';
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+Q.forEach(function(q){
+ if(Array.isArray(q)){h+='<div class="sec-t">'+esc(q[0])+'</div>';return}
+ var id='q'+(n++);h+='<div class="q"><h3>'+esc(q.h)+(q.k?'<span class="known">известно</span>':'')+'</h3>'+(q.d?'<div class="d">'+esc(q.d)+'</div>':'');
+ if(q.t==='text')h+='<input class="inp" type="text" name="'+id+'" value="'+esc(q.v||'')+'">';
+ else if(q.t==='area')h+='<textarea class="inp" name="'+id+'">'+esc(q.v||'')+'</textarea>';
+ else{var ty=q.t==='radio'?'radio':'checkbox';q.o.forEach(function(o){h+='<label class="o"><input type="'+ty+'" name="'+id+'" value="'+esc(o)+'"><span>'+esc(o)+'</span></label>'});
+  if(q.x)h+='<input class="inp other" type="text" name="'+id+'_other" placeholder="Другое: впишите свой вариант">';}
+ h+='</div>'});
+f.innerHTML=h;
+function collect(){var out=[],sec='';
+ f.querySelectorAll('.sec-t,.q').forEach(function(q){
+  if(q.classList.contains('sec-t')){out.push('\n=== '+q.textContent+' ===');return}
+  var t=q.querySelector('h3').childNodes[0].textContent.trim(),v=[];
+  q.querySelectorAll('input:checked').forEach(function(i){v.push(i.value)});
+  q.querySelectorAll('input[type=text],textarea').forEach(function(i){if(i.value.trim())v.push((i.classList.contains('other')?'Другое: ':'')+i.value.trim())});
+  out.push(t+'\n'+(v.length?v.join('; '):'(нет ответа)'))});
+ return 'Анкета по сайту VOROBA MUSIC\nДата: '+new Date().toLocaleString('ru-RU')+'\n'+out.join('\n\n')+'\n'}
+function save(){var d={};f.querySelectorAll('input,textarea').forEach(function(i,k){d[k]=(i.type==='checkbox'||i.type==='radio')?i.checked:i.value});try{localStorage.setItem(KEY,JSON.stringify(d));document.getElementById('saved').textContent='Черновик сохранён в этом браузере: '+new Date().toLocaleTimeString('ru-RU')}catch(e){}}
+function load(){try{var d=JSON.parse(localStorage.getItem(KEY)||'null');if(!d)return;f.querySelectorAll('input,textarea').forEach(function(i,k){if(!(k in d))return;if(i.type==='checkbox'||i.type==='radio')i.checked=d[k];else i.value=d[k]})}catch(e){}}
+load();f.addEventListener('input',save);f.addEventListener('change',save);
+document.getElementById('dl').onclick=function(){var b=new Blob([collect()],{type:'text/plain;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='anketa-voroba-music.txt';document.body.appendChild(a);a.click();a.remove()};
+document.getElementById('cp').onclick=function(){var t=collect(),b=document.getElementById('cp');function ok(){b.textContent='Скопировано';setTimeout(function(){b.textContent='Скопировать'},2000)}if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,function(){prompt('Скопируйте текст',t)});else prompt('Скопируйте текст',t)};
+})();
+</script>
+</body>
+</html>

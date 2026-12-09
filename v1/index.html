@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#e4161f">
+<title>VOROBA MUSIC — вариант 1, плакат и журнал (прототип)</title>
+<link rel="icon" href="../img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&family=Playfair+Display:ital,wght@1,500;1,700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<div class="proto-bar">Прототип · вариант 1 «Плакат и журнал» · <a href="../">все варианты</a> · <a href="../anketa/">анкета</a></div>
+
+<header class="hdr">
+  <a class="hdr__logo" href="#top" aria-label="VOROBA MUSIC"><img src="../img/voroba-logo-430.png" alt="VOROBA MUSIC" width="86" height="44"></a>
+  <nav class="hdr__nav" data-menu>
+    <a href="#artist">Артист</a><a href="#video">Клип</a><a href="#music">Музыка</a><a href="#roster">Лица лейбла</a><a href="#talents">Таланты</a><a href="#contacts">Контакты</a>
+  </nav>
+  <a class="hdr__cta" href="#talents">Прислать демо</a>
+  <button class="hdr__burger" data-menu-toggle aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main id="top">
+<!-- ===== 1. ПЕРВЫЙ ЭКРАН (Zero-блок: hero) ===== -->
+<section class="hero">
+  <div class="hero__photo"><img src="../img/artist-06.webp" alt="AGGAFON, артист лейбла VOROBA MUSIC" fetchpriority="high"></div>
+  <h1 class="hero__title"><span class="hero__w1">VOROBA</span><span class="hero__w2">MUSIC</span></h1>
+  <p class="hero__kicker">Музыкальный лейбл · Новые голоса · Выпуск №01</p>
+  <p class="hero__script">Aggafon</p>
+  <div class="hero__strip">
+    <div class="hero__now"><b>Сейчас</b> AGGAFON — премьера клипа «Останемся тут» и сингл «Не за себя»</div>
+    <div class="hero__btns"><a class="btn btn--light" href="#video">Смотреть клип</a><a class="btn btn--ghost" href="#talents">Мы ищем таланты</a></div>
+  </div>
+  <ul class="socials">
+    <li><a href="https://www.youtube.com/@aggafon" target="_blank" rel="noopener">YouTube</a></li>
+    <li><a href="https://vkvideo.ru/video-2000156005_147156005" target="_blank" rel="noopener">VK Видео</a></li>
+    <li><a href="https://music.yandex.ru/video?ids=605424" target="_blank" rel="noopener">Яндекс Музыка</a></li>
+    <li><a href="https://rutube.ru/video/9b1cf7bd02cc4caa950f649d53e379a1/" target="_blank" rel="noopener">Rutube</a></li>
+    <li><a href="https://www.instagram.com/aggafonmusic" target="_blank" rel="noopener">Instagram*</a></li>
+  </ul>
+</section>
+
+<!-- ===== 2. ЛЕЙБЛ: манифест ===== -->
+<section class="manifest" data-reveal>
+  <div class="issue">№ 01 / Лейбл</div>
+  <p class="manifest__text">VOROBA MUSIC — лейбл, который открывает <em>новые лица</em>. Мы записываем, снимаем и выводим на сцену артистов, у которых есть голос и своя история.</p>
+  <p class="note-tag">Текст-пример: формулировку согласуем по анкете</p>
+</section>
+
+<!-- ===== 3. АРТИСТ: журнальный разворот ===== -->
+<section class="spread" id="artist">
+  <div class="spread__photo" data-reveal><img src="../img/artist-03.webp" alt="Артём Агафонов (AGGAFON)" loading="lazy"><span class="spread__cap">Фото из материалов артиста</span></div>
+  <div class="spread__text" data-reveal>
+    <div class="issue">Артист лейбла · 01</div>
+    <h2 class="spread__name">AGGAFON</h2>
+    <p class="spread__real">Артём Людвигович Агафонов</p>
+    <p class="spread__lead"><span class="drop">М</span>ультиинструменталист, автор и исполнитель собственных песен. Лауреат и дипломант вокальных конкурсов, обладатель Гран-при шоу «Большая сцена» в номинации «Авторская песня».</p>
+    <div class="cols">
+      <p>Родился 10 февраля 1989 года в Москве. В 2015 году окончил консерваторию имени Сергея Васильевича Рахманинова.</p>
+      <p>С 2015 по 2022 год — ведущий солист Краснодарского музыкального театра. Сегодня — артист лейбла VOROBA MUSIC.</p>
+    </div>
+    <ul class="facts">
+      <li><b>1989</b><span>родился в Москве</span></li>
+      <li><b>2015</b><span>консерватория им. С. В. Рахманинова</span></li>
+      <li><b>7 лет</b><span>ведущий солист музыкального театра, 2015–2022</span></li>
+      <li><b>Гран-при</b><span>шоу «Большая сцена», «Авторская песня»</span></li>
+    </ul>
+    <a class="link-arrow" href="https://www.instagram.com/aggafonmusic" target="_blank" rel="noopener">@aggafonmusic в Instagram*</a>
+  </div>
+</section>
+
+<!-- ===== 4. ФОТО-ЛЕНТА ===== -->
+<section class="strip" aria-label="Фотографии артиста">
+  <figure><img src="../img/artist-01.webp" alt="AGGAFON, портрет" loading="lazy"></figure>
+  <figure><img src="../img/artist-02.webp" alt="AGGAFON в студии" loading="lazy"></figure>
+  <figure><img src="../img/artist-08.webp" alt="AGGAFON, крупный план" loading="lazy"></figure>
+  <figure><img src="../img/artist-04.webp" alt="AGGAFON в белом" loading="lazy"></figure>
+  <figure><img src="../img/artist-07.webp" alt="AGGAFON в полный рост" loading="lazy"></figure>
+</section>
+
+<!-- ===== 5. КЛИП ===== -->
+<section class="video" id="video">
+  <div class="video__head">
+    <div class="issue issue--light">Премьера клипа · AGGAFON · 2026</div>
+    <h2 class="h-poster">«Останемся тут»</h2>
+  </div>
+  <div class="video__tabs" role="tablist" aria-label="Где смотреть">
+    <button class="tab is-active" data-video-src="youtube" type="button">Смотреть здесь: YouTube</button>
+    <button class="tab" data-video-src="rutube" type="button">Смотреть здесь: Rutube</button>
+  </div>
+  <div class="video__box" data-video="youtube">
+    <img src="../img/clip-ostanemsya-tut.webp" alt="Кадр из клипа AGGAFON «Останемся тут»" loading="lazy">
+    <button class="video__play" data-video-play type="button" aria-label="Смотреть клип"><span></span></button>
+  </div>
+  <div class="platforms">
+    <a href="https://youtu.be/CilujD04wjQ" target="_blank" rel="noopener">YouTube ↗</a>
+    <a href="https://vkvideo.ru/video-2000156005_147156005" target="_blank" rel="noopener">VK Видео ↗</a>
+    <a href="https://music.yandex.ru/video?ids=605424" target="_blank" rel="noopener">Яндекс Музыка ↗</a>
+    <a href="https://rutube.ru/video/9b1cf7bd02cc4caa950f649d53e379a1/" target="_blank" rel="noopener">Rutube ↗</a>
+    <a href="https://disk.yandex.ru/d/YIDvRSxICgLbkA" target="_blank" rel="noopener">Скачать с Яндекс Диска ↗</a>
+  </div>
+</section>
+
+<!-- ===== 6. МУЗЫКА / РЕЛИЗЫ ===== -->
+<section class="music" id="music">
+  <div class="music__cover" data-reveal><img src="../img/cover-ne-za-sebya.webp" alt="Обложка сингла AGGAFON «Не за себя»" loading="lazy"></div>
+  <div class="music__info" data-reveal>
+    <div class="issue">Релизы</div>
+    <h2 class="h-poster h-poster--dark">Не за себя</h2>
+    <p class="music__meta">AGGAFON · сингл · VOROBA MUSIC</p>
+    <div class="player" data-player>
+      <button class="player__btn" data-play type="button" aria-label="Слушать"><i></i></button>
+      <div class="player__bar" data-bar><div class="player__fill" data-fill></div></div>
+      <span class="player__time" data-time>0:00</span>
+      <audio preload="metadata" src="../audio/ne-za-sebya-fragment.mp3"></audio>
+    </div>
+    <p class="note-tag">В прототипе — фрагмент 75 секунд</p>
+    <div class="music__links"><a class="btn btn--red" href="https://music.yandex.ru/video?ids=605424" target="_blank" rel="noopener">Яндекс Музыка</a><a class="btn btn--line" href="https://vkvideo.ru/video-2000156005_147156005" target="_blank" rel="noopener">VK</a></div>
+    <div class="soon-list">
+      <div class="soon-list__t">Дискография</div>
+      <div class="soon-row"><span>Останемся тут</span><a href="#video"><em>Клип, 2026 →</em></a></div>
+      <div class="soon-row"><span>Следующий релиз</span><em>Скоро</em></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7. ЛИЦА ЛЕЙБЛА ===== -->
+<section class="roster" id="roster">
+  <div class="roster__head"><div class="issue">Ростер</div><h2 class="h-poster h-poster--dark">Лица лейбла</h2><p>Здесь будут артисты VOROBA MUSIC. Первая обложка уже есть, следующие — за вами.</p></div>
+  <div class="roster__grid">
+    <a class="card card--artist" href="#artist"><img src="../img/artist-05.webp" alt="AGGAFON" loading="lazy"><span class="card__n">01</span><span class="card__name">AGGAFON</span><span class="card__tag">Автор-исполнитель</span></a>
+    <div class="card card--soon"><span class="card__n">02</span><span class="card__q">?</span><span class="card__name">Скоро</span><span class="card__tag">Новый артист</span></div>
+    <div class="card card--soon"><span class="card__n">03</span><span class="card__q">?</span><span class="card__name">Скоро</span><span class="card__tag">Новый артист</span></div>
+    <a class="card card--you" href="#talents"><span class="card__n">04</span><span class="card__name">Это можешь быть ты</span><span class="card__tag">Прислать демо →</span></a>
+  </div>
+</section>
+
+<!-- ===== 8. МЫ ИЩЕМ ТАЛАНТЫ ===== -->
+<section class="talents" id="talents">
+  <div class="talents__poster">
+    <div class="issue issue--light">Открытый набор</div>
+    <h2 class="talents__title">Мы ищем<br>таланты!</h2>
+    <p>Поёшь, пишешь песни, играешь? Пришли демо, видеовизитку и пару слов о себе. Мы слушаем всё, что приходит.</p>
+    <ol class="talents__how"><li>Заполни форму</li><li>Приложи демо или ссылку</li><li>Мы послушаем и напишем</li></ol>
+  </div>
+  <div class="talents__formwrap">
+    <form class="form" data-talent-form novalidate>
+      <div class="field"><label for="t-name">Имя или сценический псевдоним *</label><input id="t-name" name="name" required autocomplete="name"><small>Заполните поле</small></div>
+      <div class="field"><label for="t-genre">Жанр</label><select id="t-genre" name="genre"><option value="">Выберите</option><option>Поп</option><option>Рок</option><option>Хип-хоп / рэп</option><option>Авторская песня</option><option>Электроника</option><option>Академический вокал</option><option>Другое</option></select></div>
+      <div class="field"><label for="t-about">О себе *</label><textarea id="t-about" name="about" rows="4" required placeholder="Город, возраст, опыт, что пишете и исполняете"></textarea><small>Расскажите немного о себе</small></div>
+      <div class="field"><label for="t-link">Ссылка на демо или видеовизитку</label><input id="t-link" name="link" type="url" placeholder="Яндекс Диск, VK, YouTube, облако"><small>Ссылка должна начинаться с https://</small></div>
+      <div class="field field--file"><label for="t-files">Файлы: демо, видеовизитка, фото</label><input id="t-files" name="files" type="file" multiple accept="audio/*,video/*,image/*,.pdf"><ul class="files" data-file-list></ul><small class="hint">Аудио, видео или фото. Для больших видео лучше ссылка</small></div>
+      <div class="field"><label for="t-contact">Как с вами связаться *</label><input id="t-contact" name="contact" required placeholder="Телефон, Telegram или почта"><small>Оставьте контакт</small></div>
+      <label class="check"><input type="checkbox" name="consent" required><span>Согласен(на) на обработку персональных данных и с <a href="#" onclick="return false">политикой конфиденциальности</a> (заглушка)</span></label>
+      <button class="btn btn--red btn--wide" type="submit">Отправить заявку</button>
+      <p class="form__demo">Прототип: форма ничего не отправляет и не сохраняет.</p>
+    </form>
+    <div class="form-done" data-form-done hidden tabindex="-1">
+      <div class="form-done__big">Спасибо<span data-done-name></span>!</div>
+      <p>Заявка принята (в прототипе — только на экране). Мы послушаем материал и ответим на указанный контакт.</p>
+      <button class="btn btn--line" data-form-again type="button">Отправить ещё одну</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9. КОНТАКТЫ ===== -->
+<section class="contacts" id="contacts">
+  <div class="issue">Контакты</div>
+  <a class="contacts__mail" href="mailto:voroba-music1@yandex.ru">voroba-music1@yandex.ru</a>
+  <div class="contacts__grid">
+    <div><b>Сотрудничество и концерты</b><a href="mailto:voroba-music1@yandex.ru">voroba-music1@yandex.ru</a></div>
+    <div><b>AGGAFON в Instagram*</b><a href="https://www.instagram.com/aggafonmusic" target="_blank" rel="noopener">@aggafonmusic</a></div>
+    <div><b>Телефон, Telegram, VK лейбла</b><span class="ph">Заглушка: уточняем по анкете</span></div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <img src="../img/voroba-logo-430.png" alt="VOROBA MUSIC" width="120" height="61" loading="lazy">
+  <p>© VOROBA MUSIC · <a href="#" onclick="return false">Политика конфиденциальности</a> (заглушка)</p>
+  <p class="ftr__meta">* Instagram принадлежит компании Meta, признанной экстремистской и запрещённой в РФ.</p>
+</footer>
+<script src="../assets/proto.js?v=1"></script>
+</body>
+</html>
